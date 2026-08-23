@@ -1,0 +1,22 @@
+# Credenciales
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Archivos de audio generados
+audio.wav
+
+# Instalador compilado (binarios, no van en el repo)
+instalador/
+
+# Archivos grandes
+*.avi
+*.exe
+*.msi
+*.mp4

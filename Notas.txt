@@ -1,0 +1,48 @@
+
+El comando para crear el ejecutable es:
+auto-py-to-exe
+Este se ejecuta en el terminal de python
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://www.youtube.com/watch?v=RTsMgC36xMU
+
+Para este asistente de voz 'AsistenteSoloVoz.py' necesito que agregues nuevas funcionalidades sin cambiar el funcionamiento del sistema, mantén las librerías, la voz, la api, el rol del sistema y todas las configuraciones ya establecidas.
+
+Necesito crear una nueva versión que incluya todas las funciones del anterior, y crees una ventana GUI al ejecutarlo en la que aparezcan varias animaciones como videos según el flujo de trabajo y el estado del asistente, por lo que el tamaño de la ventana depende de los videos. Ella cada 7 interacciones cambiará de ropa por lo que se tienen varios videos con diferentes tipos de ropa.
+
+Cuando está escuchando se reproducirá un video que necesito que esté en bucle, llamado 'NAILA_VESTIDO_CASUAL_ESCUCHANDO.mp4' y 'NAILA_VESTIDO_TIPICO_ESCUCHANDO.mp4' por ejemplo, en el momento no lo tengo hecho pero puedes escribir el código y despues lo agrego.
+
+Cuando está hablando se reproducirán varios videos, hasta ahora tengo los siguientes para dos tipos de ropa: 'NAILA_VESTIDO_CASUAL_HABLANDO_1.mp4', 'NAILA_VESTIDO_CASUAL_HABLANDO_2.mp4', 'NAILA_VESTIDO_TIPICO_HABLANDO_1.mp4', 'NAILA_VESTIDO_TIPICO_HABLANDO_2.mp4'., puedes usar threading para operaciones asíncronas.
+
+Además, quiero agregarle otra funcionalidad, cuando el cliente mencione que se desean ver los QR, quiero que aparezcan en la parte superior derecha, y se puedan modificar el tamaño y coordenadas, hasta el momento tengo 3: 'QR_REDES SOCIALES.jpeg', 'QR_SATISFACCION.jpeg', 'QR_TAXI.jpeg', y al cabo de unos 15 segundos se quite.
+
+Otra funcionalidad es que quiero agregar subtítulos con texto blanco sin fondo en la parte inferior central de la pantalla, que muestre tanto lo que dice el usuario como las respuestas del asistente, para mejorar la experiencia visual de la conversación.
+
+Para cerrar el programa quiero que se haga con un comando de voz llamado 'cerra programa'.
+
+Al momento de que me des el código si quieres puedes omitir el contenido del contexto del rol del sistema y yo lo agrego aparte.
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
