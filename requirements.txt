@@ -1,0 +1,11 @@
+edge-tts
+openai
+python-dotenv
+SpeechRecognition
+PyAudio
+sounddevice
+soundfile
+gTTS
+keyboard
+opencv-python
+Pillow
